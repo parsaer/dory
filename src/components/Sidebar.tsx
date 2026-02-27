@@ -15,6 +15,7 @@ export function Sidebar() {
           className="bg-white/10 text-white w-full placeholder-white/40 rounded-lg px-3 py-1 text-sm outline-none"
         />
       </div>
+
       {/* notes list */}
       <div className="flex-1 overflow-y-auto">
         {filtered.map(note=>(
@@ -28,11 +29,16 @@ export function Sidebar() {
               {new Date(note.updatedAt).toLocaleDateString()}
             </p>
           </div>
-        ))
-
-        }
+        ))}
       </div>
+
       {/* new note btn */}
+      <div className="p-3 border-t border-white/10">
+        <button
+          className="w-full bg-yellow-500/20 hover:bg-yellow-500/30 rounded-lg py-2 text-sm font-medium"
+        >+ New Note
+        </button>
+      </div>
     </div>
   );
 }
