@@ -16,6 +16,22 @@ export function Sidebar() {
         />
       </div>
       {/* notes list */}
+      <div className="flex-1 overflow-y-auto">
+        {filtered.map(note=>(
+          <div
+            key={note.id}
+            onClick={()=>dispatch({type:"SELECT_NOTE", id:note.id})}
+            className={`px-4 py-3 cursor-pointer border-b border-white/5 ${state.selectedId === note.id ? "bg-yellow-500/20" : "hover:bg-white/5"}`}
+          >
+            <p className="text-white text-sm font-medium truncate">{note.title}</p>
+            <p className="text-white/40 text-xs mt-0.5">
+              {new Date(note.updatedAt).toLocaleDateString()}
+            </p>
+          </div>
+        ))
+
+        }
+      </div>
       {/* new note btn */}
     </div>
   );
