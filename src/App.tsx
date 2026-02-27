@@ -1,8 +1,11 @@
 import "./index.css";
+import { NotesProvider } from "./store/NotesContext";
 
 export function App() {
   return (
-    <div>humble beginnings</div>
+    <NotesProvider>
+      {/* boom state mngmnt done */}
+    </NotesProvider>
   );
 }
 
