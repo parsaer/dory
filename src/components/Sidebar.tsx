@@ -36,6 +36,7 @@ export function Sidebar() {
       <div className="p-3 border-t border-white/10">
         <button
           className="w-full bg-yellow-500/20 hover:bg-yellow-500/30 rounded-lg py-2 text-sm font-medium"
+          onClick={()=>dispatch({type:"CREATE_NOTE"})}
         >+ New Note
         </button>
       </div>
