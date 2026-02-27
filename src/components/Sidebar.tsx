@@ -12,7 +12,7 @@ export function Sidebar() {
           placeholder="Search"
           value={state.searchQuery}
           onChange={e=>dispatch({type: "SET_SEARCH", query: e.target.value})}
-          className="bg-white/10 text-white w-full placeholder-white/40 rounded-lg px-3 py-1 text-sm outline-none"
+          className="bg-white/10 text-white w-full placeholder-white/40 rounded-lg px-3 py-1.5 text-sm outline-none"
         />
       </div>
 
